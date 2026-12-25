@@ -1,0 +1,3 @@
+# Reproduction source layout
+
+Download [JoyLab-G12Mix50-source.zip](./JoyLab-G12Mix50-source.zip) and extract it into an empty directory. All 89 reviewed source-release files, including the nested G03plus and Qwen source code, are arranged at their original relative paths. Run the commands in the extracted README from that directory. The archive SHA-256 is `ceb83e7e81d650e4966543aa0e33df6bff725c1d385ca8668bf80c3092bf7136`. `CODE_SHA256SUMS` verifies the extracted files. The technical report at the repository root is byte-identical to the archive copy. The four root-level Python scripts are provided as convenient browsable copies. No official text, predictions, model binaries, or credentials are included; the exact private frozen artifacts are listed in the README.
